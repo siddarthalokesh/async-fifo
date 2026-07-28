@@ -1,0 +1,66 @@
+# =============================================================================
+#  Vivado / Xilinx build artifacts — DO NOT track
+# =============================================================================
+
+# --- Vivado run directories ---
+*.runs/
+*.sim/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.Xil/
+.Xil/
+
+# --- Vivado journal / log files ---
+*.jou
+*.log
+*.str
+*.debug
+*.pb
+
+# --- Vivado lock file (created when project is open) ---
+*.xpr.lock
+
+# --- Webtalk usage-statistics files ---
+webtalk*.xml
+webtalk*.jou
+webtalk*.log
+
+# --- Xilinx IP-generated files ---
+*.xci
+*.xcix
+ip/
+
+# --- Bitstream & programming files ---
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+
+# --- Simulation compiled libraries & waveform databases ---
+compile_simlib/
+xsim.dir/
+*.wdb
+*.xsim
+*.vcd
+*.fst
+*.wlf
+
+# --- Vivado backup / autosave ---
+*.bak
+*.backup
+
+# --- OS noise ---
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# =============================================================================
+#  Files intentionally tracked (kept in repo)
+# =============================================================================
+# async fifo.xpr                              (Vivado project descriptor)
+# async fifo.srcs/sources_1/**/*.v            (RTL source files)
+# async fifo.srcs/sim_1/**/*.v                (Testbench files)
+# README.md
+# .gitignore
